@@ -32,6 +32,7 @@ dev = [
     "pytest-benchmark>=4",
     "django>=5",
     "django-compressor>=4",
+    "dj-cinch>=0.1; python_version >= '3.11'",
     "django-stubs>=5",
     "ty>=0.0.11",
     "tinycss2>=1.5.1",

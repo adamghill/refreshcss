@@ -107,10 +107,10 @@ Options:
 refreshcss styles.css templates/ -r -o cleaned.css
 ```
 
-#### 2. Django Compressor Filter (`src/refreshcss/filters.py`)
+#### 2. dj-cinch and django-compressor Filter (`src/refreshcss/filters.py`)
 
 **`RefreshCSSFilter`**:
-- Integrates with `django-compressor` as a filter.
+- Integrates with `dj-cinch` and `django-compressor` as a filter. It doesn't import either library.
 - Caches the parsed `DjangoSite` object for performance.
 - Automatically runs during `python manage.py compress`.
 
@@ -182,7 +182,7 @@ Test files are organized by component:
 
 **Dev**:
 - `pytest`, `pytest-django`, `pytest-cov`, `pytest-benchmark`
-- `django`, `django-compressor`
+- `django`, `django-compressor`, `dj-cinch`
 - `ruff` - Linting and formatting
 - `uv_build` - Build backend
 
