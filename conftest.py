@@ -9,6 +9,8 @@ def pytest_configure():
     settings.configure(
         BASE_DIR=base_dir,
         SECRET_KEY="this-is-a-secret",
+        STATIC_URL="/static/",
+        STATIC_ROOT=base_dir / "static",
         TEMPLATES=[
             {
                 "BACKEND": "django.template.backends.django.DjangoTemplates",

@@ -1,3 +1,7 @@
+## Unreleased
+
+- Support [`dj-cinch`](https://github.com/adamghill/dj-cinch) without `django-compressor` installed.
+
 ## 0.6.0
 
 - Much better modern CSS support via `tinycss2`.

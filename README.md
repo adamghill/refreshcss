@@ -8,7 +8,7 @@
 
 ## 🔧 Installation
 
-### To use the `refreshcss` library or use the `django-compressor` integration
+### To use the `refreshcss` library or use the `dj-cinch` or `django-compressor` integration
 
 `uv add refreshcss`
 
@@ -23,7 +23,7 @@
 - Filters out unused classes, ids, and elements from CSS based on HTML templates
 - Supports modern CSS syntax, including nested rules, container queries, and media queries
 - Handles Django/Jinja-style HTML templates with context-aware extraction
-- Integrates with `django-compressor` to clean CSS during the `compress` command
+- Integrates with `dj-cinch` and `django-compressor` to clean CSS during the `compress` command
 - Command-line interface for use in CI/CD pipelines
 
 ### ⌨️ Command-line interface
@@ -42,6 +42,23 @@ Options:
                          specified, the encoding will be guessed.
   --version              Show the version and exit.
   --help                 Show this message and exit.
+```
+
+### 🗜️ Integrate with dj-cinch
+
+Add `"refreshcss.filters.RefreshCSSFilter"` to the CSS filters of [`dj-cinch`](https://github.com/adamghill/dj-cinch) in the Django settings file.
+
+```python
+DJ_CINCH = {
+    "BACKENDS": {
+        "css": {
+            "FILTERS": [
+                "refreshcss.filters.RefreshCSSFilter",
+                ...
+            ],
+        },
+    },
+}
 ```
 
 ### 🗜️ Integrate with django-compressor
