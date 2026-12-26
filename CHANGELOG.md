@@ -1,4 +1,4 @@
-## Unreleased
+## 0.7.0
 
 - Support [`dj-cinch`](https://github.com/adamghill/dj-cinch) without `django-compressor` installed.
 
