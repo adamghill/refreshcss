@@ -1,3 +1,7 @@
+## 0.7.1
+
+- Fix used CSS being removed with newer versions of `justhtml`, which sanitize HTML by default. `justhtml>=1.22.0` is now required.
+
 ## 0.7.0
 
 - Support [`dj-cinch`](https://github.com/adamghill/dj-cinch) without `django-compressor` installed.

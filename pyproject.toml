@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 dependencies = [
-    "justhtml>=0.32.0",
+    "justhtml>=1.22.0",
     "tinycss2>=1.5.1",
 ]
 
@@ -36,7 +36,7 @@ dev = [
     "django-stubs>=5",
     "ty>=0.0.11",
     "tinycss2>=1.5.1",
-    "justhtml>=0.32.0",
+    "justhtml>=1.22.0",
     "ruff>=0.8.0",
 ]
 

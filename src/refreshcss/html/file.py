@@ -58,14 +58,15 @@ class File:
         clean_text = re.sub(DJANGO_STATEMENT_RE, " ", clean_text)
         clean_text = re.sub(DJANGO_VARIABLE_RE, " ", clean_text)
 
+        # The DOM is only read, never output, and sanitizing would drop the classes and ids to find
         # Heuristic: if it looks like a full document, parse as document
         text_lower = clean_text.lower()
         if "<html" in text_lower or "<!doctype" in text_lower:
-            return JustHTML(clean_text, track_node_locations=True)
+            return JustHTML(clean_text, track_node_locations=True, sanitize=False)
 
         # Otherwise parse as fragment (avoids auto-adding html/head/body)
         ctx = FragmentContext("body")
-        return JustHTML(clean_text, fragment_context=ctx, track_node_locations=True)
+        return JustHTML(clean_text, fragment_context=ctx, track_node_locations=True, sanitize=False)
 
     def _walk(self, node):
         yield node
